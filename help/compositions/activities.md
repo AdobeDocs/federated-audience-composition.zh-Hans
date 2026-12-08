@@ -241,7 +241,7 @@ ht-degree: 37%
 >
 >如果您有多个集客过渡，您首先需要从下拉列表中选择&#x200B;**主集**。
 
-添加&#x200B;**重复数据删除**&#x200B;活动后，您可以选择用于标识重复项的字段。 选择&#x200B;**添加属性**&#x200B;以标识可能发生重复项的字段。
+添加&#x200B;**重复数据删除**&#x200B;活动后，您可以选择用于标识重复项的字段。 Select **添加属性**&#x200B;以标识可能发生重复项的字段。
 
 ![](./assets/activities/deduplication.png)
 
@@ -376,7 +376,7 @@ ht-degree: 37%
 
 >[!ENDTABS]
 
-您还可以筛选已协调的数据。 选择&#x200B;**创建过滤器**&#x200B;以使用查询Modeler创建自定义条件。 有关使用查询Modeler的更多信息，请阅读[查询Modeler概述](../query/home.md)
+您还可以筛选已协调的数据。 Select **创建筛选器**&#x200B;以使用查询Modeler创建自定义条件。 有关使用查询Modeler的更多信息，请阅读[查询Modeler概述](../query/home.md)
 
 +++
 
@@ -422,7 +422,7 @@ ht-degree: 37%
 
 ![](./assets/activities/save-audience.png){zoomable="yes" width="30%"}
 
-现在，您可以指定映射以选择要转移到新创建的受众的字段。 选择&#x200B;**添加受众映射**，然后选择源受众和目标受众字段，并根据需要重复任意次数。
+现在，您可以指定映射以选择要转移到新创建的受众的字段。 Select **添加受众映射**&#x200B;并选择源受众和目标受众字段，并根据需要重复任意次数。
 
 添加映射后，您可以选择主身份和命名空间以标识数据库中的目标用户档案。 主身份字段用于识别用户档案，而身份命名空间用作识别身份的键。
 
@@ -529,7 +529,7 @@ ht-degree: 37%
 
 ![选定数据集部分已突出显示。](/help/compositions/assets/activities/enrich-fields/select-dataset-standard.png){width="300" zoomable="yes"}
 
-选择数据集后，您可以看到将用于标识数据库中的用户档案的主标识字段。 但是，您需要映射主字段和必填字段。 选择&#x200B;**[!UICONTROL 添加字段]**&#x200B;并为要映射的每个属性指定&#x200B;**[!UICONTROL Source]**&#x200B;字段（外部数据）和&#x200B;**[!UICONTROL 目标]**&#x200B;字段（架构字段）。
+选择数据集后，您可以看到将用于标识数据库中的用户档案的主标识字段。 但是，您需要映射主字段和必填字段。 Select **[!UICONTROL 添加字段]**&#x200B;并为要映射的每个属性指定&#x200B;**[!UICONTROL Source]**&#x200B;字段（外部数据）和&#x200B;**[!UICONTROL 目标]**&#x200B;字段（架构字段）。
 
 ![添加字段按钮和字段映射部分突出显示。](/help/compositions/assets/activities/enrich-fields/specify-mapping-standard.png){width="300" zoomable="yes"}
 
@@ -550,7 +550,7 @@ ht-degree: 37%
 
 ![选定数据集部分已突出显示。](/help/compositions/assets/activities/enrich-fields/select-dataset-relational.png){width="300" zoomable="yes"}
 
-选择数据集后，您可以查看数据库的主键和版本描述符。  但是，您需要映射主键和必填字段。 选择&#x200B;**[!UICONTROL 添加字段]s**&#x200B;并为要映射的每个属性指定&#x200B;**[!UICONTROL Source]**&#x200B;字段（外部数据）和&#x200B;**[!UICONTROL 目标]**&#x200B;字段（架构字段）。
+选择数据集后，您可以查看数据库的主键和版本描述符。  但是，您需要映射主键和必填字段。 Select **[!UICONTROL 添加字段]s**&#x200B;并为要映射的每个属性指定&#x200B;**[!UICONTROL Source]**&#x200B;字段（外部数据）和&#x200B;**[!UICONTROL 目标]**&#x200B;字段（架构字段）。
 
 ![添加字段按钮和字段映射部分突出显示。](/help/compositions/assets/activities/enrich-fields/specify-mapping-relational.png){width="300" zoomable="yes"}
 
@@ -619,7 +619,7 @@ ht-degree: 37%
 >
 >在执行合成之前，请确保已按希望运行拆分的顺序对子集排序。
 
-将&#x200B;**Split**&#x200B;活动添加到合成后，您现在可以决定如何对受众进行子集。 选择&#x200B;**添加区段**&#x200B;以创建不同的分支路径。
+将&#x200B;**Split**&#x200B;活动添加到合成后，您现在可以决定如何对受众进行子集。 Select **添加区段**&#x200B;以创建不同的分支路径。
 
 现在，您可以提供每个子路径的详细信息。 您可以为子路径命名并指定过滤条件。 要创建筛选条件，请选择&#x200B;**创建筛选器**&#x200B;并使用查询Modeler配置筛选规则。 有关使用查询Modeler的更多信息，请阅读[查询Modeler概述](../query/home.md)。
 
