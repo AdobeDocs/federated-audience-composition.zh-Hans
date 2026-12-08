@@ -428,7 +428,7 @@ ht-degree: 37%
 
 此外，您还可以设置受众的数据过期时间。 数据过期时间决定受众成员资格过期后的天数。 数据到期时间范围为1到3650天（10年）。 默认情况下，此值设置为30。
 
-保存受众后，您可以使用外部受众API更新外部受众的属性，包括延长其数据到期日期。 延长到期日期，以保留超出当前到期日期的受众数据。 有关详细信息，请参阅[更新外部受众](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience)和[延长外部受众的数据过期时间](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)。
+保存受众后，您可以使用外部受众API更新外部受众的属性，包括延长其数据到期日期。 延长到期日期，以保留超出当前到期日期的受众数据。 有关详细信息，请参阅[更新外部受众](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/segmentation/api/external-audiences#update-audience)和[延长外部受众的数据过期时间](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)。
 
 +++
 
@@ -517,7 +517,7 @@ ht-degree: 37%
 
 >[!IMPORTANT]
 >
->如果选定的数据集&#x200B;**未**&#x200B;启用upsert，则数据将被&#x200B;**替换**。 要了解如何为数据集启用更新插入，请阅读[启用更新插入指南](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/enable-upsert)。
+>如果选定的数据集&#x200B;**未**&#x200B;启用upsert，则数据将被&#x200B;**替换**。 要了解如何为数据集启用更新插入，请阅读[启用更新插入指南](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/catalog/datasets/enable-upsert)。
 
 将&#x200B;**[!UICONTROL 保存字段]**&#x200B;活动添加到合成后，您可以为该活动提供一个标签，并选择要使用的Adobe Experience Platform架构。 架构可以是标准架构或关系架构。
 
