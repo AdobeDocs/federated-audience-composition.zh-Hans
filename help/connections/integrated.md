@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 10dcdd07bea2a69db4f2413faa7979d3c58de318
 workflow-type: tm+mt
-source-wordcount: '4385'
+source-wordcount: '4460'
 ht-degree: 7%
 ---
 # 在Experience Platform UI中创建连接
@@ -71,7 +71,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 
 要创建连接，请在&#x200B;**[!UICONTROL 连接]**&#x200B;部分中选择&#x200B;**[!UICONTROL 源]**。
 
-此时将显示“源”目录。 选择&#x200B;**[!UICONTROL 联合数据]**&#x200B;可查看组织可用的联合数据库列表。
+此时将显示“源”目录。 Select **[!UICONTROL 联合数据]**，以查看贵组织的可用联合数据库列表。
 
 ![源目录中的联合数据部分突出显示。](/help/connections/assets/integrated/federated-data-sources.png)
 
@@ -127,7 +127,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 | 帐户 | Azure应用程序注册的应用程序ID （**客户端ID**）。 |
 | 密码 | Azure应用程序的&#x200B;**客户端密钥**&#x200B;值。 |
 | 数据库 | 数据库的名称。 如果在服务器名称中指定此字段，可将此字段留空。 |
-| 选项 | 用于连接的其他选项。 对于Azure Synapse Analytics，您可以指定连接器支持的身份验证类型。 目前，联合受众组合支持`ActiveDirectoryMSI`。 有关连接字符串的更多信息，请参阅Microsoft文档[&#128279;](https://learn.microsoft.com/en-us/sql/connect/odbc/using-azure-active-directory?view=sql-server-ver15#example-connection-strings){target="_blank"}中的示例连接字符串部分。 |
+| 选项 | 用于连接的其他选项。 对于Azure Synapse Analytics，您可以指定连接器支持的身份验证类型。 目前，联合受众组合支持`ActiveDirectoryMSI`。 有关连接字符串的更多信息，请参阅Microsoft文档](https://learn.microsoft.com/en-us/sql/connect/odbc/using-azure-active-directory?view=sql-server-ver15#example-connection-strings){target="_blank"}中的[示例连接字符串部分。 |
 
 或者，您也可以使用服务主体身份验证安全地配置Azure Synapse Analytics连接。 您应该将服务主体身份验证用于生产级集成以及自动化方案。
 
@@ -143,7 +143,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 
 +++
 
-在Azure门户中，您首先需要创建新的应用程序注册。 在为应用程序指定唯一名称后，选择&#x200B;**注册**。 此时会显示&#x200B;**概述**&#x200B;页面。 确保记下&#x200B;**应用程序（客户端） ID**&#x200B;和&#x200B;**目录（租户） ID**&#x200B;值。
+在Azure门户中，您首先需要创建新的应用程序注册。 在为应用程序指定唯一名称后，Select **注册**。 此时会显示&#x200B;**概述**&#x200B;页面。 确保记下&#x200B;**应用程序（客户端） ID**&#x200B;和&#x200B;**目录（租户） ID**&#x200B;值。
 
 ![概述页面中的应用程序（客户端）ID已突出显示。](/help/connections/assets/home/azure-client-id.png)
 
@@ -205,8 +205,8 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 
 | 字段 | 描述 |
 | ----- | ----------- |
-| HTTP 路径 | 群集或仓库的路径。 有关路径的详细信息，请阅读有关连接详细信息[&#128279;](https://docs.databricks.com/aws/en/integrations/compute-details){target="_blank"}的DataBricks文档。 |
-| Catalog | DataBriks目录的名称。 有关DataBricks中目录的详细信息，请阅读有关目录[&#128279;](https://docs.databricks.com/aws/en/catalogs/){target="_blank"}的DataBricks文档 |
+| HTTP 路径 | 群集或仓库的路径。 有关路径的详细信息，请阅读有关连接详细信息](https://docs.databricks.com/aws/en/integrations/compute-details){target="_blank"}的[DataBricks文档。 |
+| Catalog | DataBriks目录的名称。 有关DataBricks中目录的详细信息，请阅读有关目录](https://docs.databricks.com/aws/en/catalogs/){target="_blank"}的[DataBricks文档 |
 | 工作架构 | 用于工作表的数据库模式的名称。 <br/><br/>**注意：**&#x200B;您可以从数据库使用&#x200B;**any**&#x200B;架构，包括用于临时数据处理的架构，只要您具有连接到此架构所需的权限。 但是，在使用同一数据库连接多个沙盒时，**必须**&#x200B;使用不同的工作架构。 |
 | 选项 | 用于连接的其他选项。 下表列出了可用的选项。 |
 
@@ -229,6 +229,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 | 字段 | 描述 |
 | ----- | ----------- |
 | 服务帐户 | 服务帐户的电子邮件地址。 有关详细信息，请阅读[Google Cloud Service帐户文档](https://cloud.google.com/iam/docs/service-accounts-create){target="_blank"}。 |
+| 密钥文件路径 | 粘贴与Google Cloud中下载的完全相同的Google Cloud服务帐户密钥文件的完整JSON内容。 包含整个JSON对象，从左大括号(`{`)到右大括号(`}`)。<br><br>**重要信息：** **密钥文件路径**&#x200B;字段需要服务帐户密钥文件的完整JSON内容，而不是文件路径。 请勿输入文件路径、部分JSON内容或密钥文件的修改版本。 |
 
 如果选择&#x200B;**[!UICONTROL OAuth2授权代码]**，则可以添加以下登录信息：
 
@@ -242,7 +243,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 | 客户端密码 | Google BigQuery项目的客户端密钥。 此字段充当项目的密码。 |
 | 访问范围 | 预填充的信息，该信息列出您的OAuth令牌在Google云资源中有权使用的范围。 |
 
-选择&#x200B;**[!UICONTROL 登录]**&#x200B;以完成您的身份验证。
+Select **[!UICONTROL 登录]**&#x200B;以完成身份验证。
 
 如果您选择&#x200B;**[!UICONTROL WIF]**，则&#x200B;**不**&#x200B;需要提供任何登录信息。 但是，您&#x200B;**必须**&#x200B;将客户端库配置添加为&#x200B;**[!UICONTROL 配置文件路径]**。 有关客户端库配置的更多信息，请阅读[Google BigQuery （工作负载标识联合）配置部分](#wif-configuration)。
 
@@ -278,8 +279,8 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 | 字段 | 描述 |
 | ----- | ----------- |
 | Server | Microsoft Fabric服务器的URL。 |
-| 应用程序Id | Microsoft结构的应用程序ID。 有关应用程序ID的详细信息，请阅读有关应用程序设置[&#128279;](https://learn.microsoft.com/en-us/fabric/workload-development-kit/create-entra-id-app){target="_blank"}的Microsoft Fabric文档。 |
-| 客户端密码 | 应用程序的客户端密码。 有关客户端密钥的详细信息，请阅读有关应用程序设置[&#128279;](https://learn.microsoft.com/en-us/fabric/workload-development-kit/create-entra-id-app#step-8-generate-a-secret-for-your-application){target="_blank"}的Microsoft Fabric文档。 |
+| 应用程序Id | Microsoft结构的应用程序ID。 有关应用程序ID的详细信息，请阅读有关应用程序设置](https://learn.microsoft.com/en-us/fabric/workload-development-kit/create-entra-id-app){target="_blank"}的[Microsoft Fabric文档。 |
+| 客户端密码 | 应用程序的客户端密码。 有关客户端密钥的详细信息，请阅读有关应用程序设置](https://learn.microsoft.com/en-us/fabric/workload-development-kit/create-entra-id-app#step-8-generate-a-secret-for-your-application){target="_blank"}的[Microsoft Fabric文档。 |
 | 选项 | 用于连接的其他选项。 下表列出了可用的选项。 |
 
 对于Microsoft Fabric ，可以设置以下附加选项：
@@ -339,7 +340,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 | 客户端 ID | Snowflake项目中的客户端ID。 此字段充当项目的用户名。 |
 | 客户端密码 | Snowflake项目中的客户端密钥。 此字段充当项目的密码。 |
 
-选择&#x200B;**[!UICONTROL 登录]**&#x200B;以完成您的身份验证。
+Select **[!UICONTROL 登录]**&#x200B;以完成身份验证。
 
 输入登录详细信息后，您可以添加以下详细信息：
 
@@ -347,7 +348,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 | ----- | ----------- |
 | 数据库 | 数据库的名称。 如果在服务器名称中指定此字段，可将此字段留空。 |
 | 工作架构 | 用于工作表的数据库模式的名称。 <br/><br/>**注意：**&#x200B;您可以从数据库使用&#x200B;**any**&#x200B;架构，包括用于临时数据处理的架构，只要您具有连接到此架构所需的权限。 但是，在使用同一数据库连接多个沙盒时，**必须**&#x200B;使用不同的工作架构。 |
-| 私钥 | Snowflake帐户的Base64编码私钥。 您可以生成加密或未加密的私钥。 如果您使用的是加密的私钥，那么在针对Experience Platform进行身份验证时，还必须提供私钥密码。 阅读有关[检索Snowflake私钥](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/sources/connectors/databases/snowflake)的指南以了解更多信息。 |
+| 私钥 | Snowflake帐户的Base64编码私钥。 您可以生成加密或未加密的私钥。 如果您使用的是加密的私钥，那么在针对Experience Platform进行身份验证时，还必须提供私钥密码。 阅读有关[检索Snowflake私钥](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/databases/snowflake)的指南以了解更多信息。 |
 | 私钥的密码短语 | 私钥密码是附加的安全层，在使用加密的私钥进行身份验证时必须使用该安全层。 如果您使用未加密的私钥，则无需提供密码。 |
 | 选项 | 用于连接的其他选项。 下表列出了可用的选项。 |
 
@@ -357,8 +358,8 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 | ------- | ----------- |
 | workschema | 用于工作表的数据库模式的名称。 |
 | TimeZoneName | 要使用的时区的名称。 此值表示`TIMEZONE`会话参数。 默认情况下，将使用系统时区。 有关时区的更多信息，请阅读[Snowflake关于时区的文档](https://docs.snowflake.com/en/sql-reference/parameters#timezone){target="_blank"}。 |
-| WeekStart | 您希望一周开始的那一天。 此值表示`WEEK_START`会话参数。 有关周开始的详细信息，请阅读有关周开始参数[&#128279;](https://docs.snowflake.com/en/sql-reference/parameters#week-start){target="_blank"}的Snowflake文档 |
-| UseCachedResult | 一个布尔值，确定是否使用Snowflake缓存的结果。 此值表示`USE_CACHED_RESULTS`会话参数。 默认情况下，此值设置为true。 有关此参数的更多信息，请阅读有关保留结果[&#128279;](https://docs.snowflake.com/en/user-guide/querying-persisted-results){target="_blank"}的Snowflake文档。 |
+| WeekStart | 您希望一周开始的那一天。 此值表示`WEEK_START`会话参数。 有关周开始的详细信息，请阅读有关周开始参数](https://docs.snowflake.com/en/sql-reference/parameters#week-start){target="_blank"}的[Snowflake文档 |
+| UseCachedResult | 一个布尔值，确定是否使用Snowflake缓存的结果。 此值表示`USE_CACHED_RESULTS`会话参数。 默认情况下，此值设置为true。 有关此参数的更多信息，请阅读有关保留结果](https://docs.snowflake.com/en/user-guide/querying-persisted-results){target="_blank"}的[Snowflake文档。 |
 | bulkThreads | 用于Snowflake批量加载器的线程数。 添加线程越多，批量负载越大，性能越好。 默认情况下，此值设置为1。 |
 | chunkSize | 每个批量加载程序块的文件大小。 与更多线程同时使用时，您可以提高批量加载的性能。 默认情况下，此值设置为128 MB。 有关区块大小的更多信息，请阅读有关准备数据文件的[Snowflake文档](https://docs.snowflake.com/en/user-guide/data-load-considerations-prepare){target="_blank"}。 |
 | StageName | 预配置的内部暂存环境的名称。 这可用于批量加载，而不是创建新的临时阶段。 |
@@ -431,7 +432,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 
 选择架构后，选择&#x200B;**[!UICONTROL 下一步]**&#x200B;继续。
 
-## 审查 {#review}
+## 审阅 {#review}
 
 此时会显示&#x200B;**[!UICONTROL 审核]**&#x200B;页面。 在此页上，您可以查看联合数据库连接的详细信息。 如果详细信息正确，请选择&#x200B;**[!UICONTROL 完成]**&#x200B;以创建连接。
 
@@ -468,7 +469,7 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 
 在Google Cloud Console的&#x200B;**IAM和管理部分**&#x200B;中创建一个&#x200B;**工作负载标识池**。 这使您能够组织和管理外部身份。
 
-选择&#x200B;**添加提供程序**&#x200B;以创建标识提供程序。 这通过提供有关身份提供程序的相关元数据，在Google Cloud中的身份提供程序和工作者身份池之间配置单向信任。
+Select **添加提供程序**&#x200B;以创建身份提供程序。 这通过提供有关身份提供程序的相关元数据，在Google Cloud中的身份提供程序和工作者身份池之间配置单向信任。
 
 ![Google Cloud中突出显示“添加提供程序”按钮。](/help/connections/assets/home/select-add-provider.png)
 
@@ -482,11 +483,11 @@ Experience Platform联合受众构成允许您从第三方数据仓库构建和�
 | 启用的提供程序 | 一个布尔值，用于确定是启用还是禁用提供程序。 |
 | 属性映射 | 要与角色匹配的映射。 此信息已存在。 |
 
-创建提供程序后，您需要创建一个IAM策略，让工作负载标识池标识模拟服务帐户。 选择&#x200B;**授予访问权限**&#x200B;以打开“授予对服务帐户的访问权限”对话框。
+创建提供程序后，您需要创建一个IAM策略，让工作负载标识池标识模拟服务帐户。 Select **授予访问权限**&#x200B;以打开“授予对服务帐户的访问权限”对话框。
 
-在该对话框中，选择&#x200B;**使用服务帐户模拟**&#x200B;授予访问权限。 在&#x200B;**选择承担者**&#x200B;部分中，您需要创建属性映射。
+在该对话框中，选择&#x200B;**使用服务帐户模拟**&#x200B;授予访问权限。 在&#x200B;**Select主体**&#x200B;部分中，您需要创建属性映射。
 
-选择&#x200B;**aws_role**&#x200B;并添加`arn:aws:sts::AWSAccountID:assumed-role/AWSRoleName`作为值，使用之前提供的值替换`AWSAccountID`和`AWSRoleName`。
+Select **aws_role**&#x200B;并添加`arn:aws:sts::AWSAccountID:assumed-role/AWSRoleName`作为值，使用之前提供的值替换`AWSAccountID`和`AWSRoleName`。
 
 ![显示“授予访问权限”对话框。](/help/connections/assets/home/aws-role.png)
 
