@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/SWOFxsQrWwsWdyiaxZP2H3XuX-E0PfRu2C5zZtX
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 5e66aa3192f15062517a2398f87212c7e7c94622
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 100%
+source-wordcount: '388'
+ht-degree: 84%
 ---
 # 使用受众 {#gs-audiences}
 
@@ -27,6 +27,16 @@ ht-degree: 100%
 执行构成后，生成的受众将会作为外部受众保存在 Adobe Experience Platform 中，并可进入 Adobe Real-Time Customer Data Platorm 和/或 Adobe Journey Optimizer。
 
 您可以将这些受众激活到 Adobe Experience Platform 支持的任何目标。 了解如何在 [Adobe Experience Platform](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/destinations/home){target="_blank"} 中使用目标
+
+>[!IMPORTANT]
+>
+>在创建具有联合受众构成的受众之前，请确保数据仓库中的源数据符合数据卫生要求。 源数据中不受支持的字符可能会导致受众门户中的受众创建失败。
+>
+>一些不受支持的字符示例包括：
+>* 反斜线(`\`)
+>* 值中的双引号(`"`)
+>* 双引号后跟逗号(`"",`)，例如： `""Nation Wide Financial"", Investment`
+>* 控制字符，如`\u0000`和`\u0002`
 
 >[!NOTE]
 >
