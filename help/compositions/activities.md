@@ -7,9 +7,9 @@ TQID: https://experienceleague.adobe.com/hyCx0law7owYRhatvfX4o9OJQkd0pYEaj47iLi5
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
+source-git-commit: 77c68f4582cea830886d74a9834a73690a7f377e
 workflow-type: tm+mt
-source-wordcount: '5480'
+source-wordcount: '5559'
 ht-degree: 37%
 ---
 # 活动概述
@@ -427,6 +427,8 @@ ht-degree: 37%
 添加映射后，您可以选择主身份和命名空间以标识数据库中的目标用户档案。 主身份字段用于识别用户档案，而身份命名空间用作识别身份的键。
 
 此外，您还可以设置受众的数据过期时间。 数据过期时间决定受众成员资格过期后的天数。 数据到期时间范围为1到3650天（10年）。 默认情况下，此值设置为30。
+
+保存受众后，您可以使用外部受众API更新外部受众的属性，包括延长其数据到期日期。 延长到期日期，以保留超出当前到期日期的受众数据。 有关详细信息，请参阅[更新外部受众](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/segmentation/api/external-audiences#update-audience)和[延长外部受众的数据过期时间](https://experienceleague.adobe.com/zh-hans/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)。
 
 +++
 
