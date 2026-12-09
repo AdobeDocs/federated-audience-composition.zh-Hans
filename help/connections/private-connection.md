@@ -1,13 +1,11 @@
 ---
 title: 使用专用连接连接到联合受众合成
 description: 了解如何使用专用连接设置并连接到联合受众合成。 这包括PrivateLink或站点到站点VPN。
-source-git-commit: c4096e842caf383dee2e43bc80e18e1ac2036faf
+source-git-commit: 859e692aa812cd1784b0aeeeb1002b6ec7beada0
 workflow-type: tm+mt
-source-wordcount: '1634'
-ht-degree: 0%
-
+source-wordcount: '1600'
+ht-degree: 1%
 ---
-
 
 # 与联合受众组合的专用连接
 
@@ -146,8 +144,10 @@ ht-degree: 0%
 
 要连接到Google Big Query，您首先需要创建一个Google Cloud Platform高可用性VPN网关和一个云路由器。
 
-设置GCP HA VPN网关和云路由器后，请与Adobe客户关怀代表共享以下详细信息： **GCP HA VPN网关**、**Private Service Connect (PSC) IP**&#x200B;以及&#x200B;**自治系统编号(ASN)**。
+设置GCP HA VPN网关和云路由器后，请与Adobe客户关怀代表共享以下详细信息：
 
-使用这些详细信息，Adobe可以建立您的连接所需的VPN通道。 建立VPN通道后，Adobe提供&#x200B;**VPN通道公共IP地址和私有IP地址**、**预共享密钥**&#x200B;以及&#x200B;**自治系统编号**。
+* GCP HA VPN网关详细信息
+* 专用服务连接(PSC) IP地址
+* 自治系统编号(ASN)
 
-您现在可以在Google Cloud Platform帐户中配置VPN通道。 有关详细信息，请阅读[创建HA VPN连接指南](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws)。
+您现在可以在Google Cloud Platform帐户中配置VPN通道。 有关详细信息，请参阅有关[创建HA VPN连接指南](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws)的Google Cloud文档。
